@@ -80,7 +80,7 @@ body.genospect-site {
 	top: 0;
 	left: 0;
 	z-index: 1000;
-	width: 18rem;
+	width: 15rem;
 	height: 100vh;
 	background: linear-gradient(180deg, #03090e 0%, #061019 55%, #02070b 100%);
 	border-right: 1px solid var(--line-dark);
@@ -182,7 +182,7 @@ body.genospect-site {
 	box-shadow: 0 0 10px rgba(50, 215, 223, 0.8);
 }
 
-#main-content { margin-left: 18em; }
+#main-content { margin-left: 15rem; }
 
 .hero {
 	position: relative;
@@ -475,7 +475,7 @@ body.genospect-site {
 .section {
 	position: relative;
 	overflow: hidden;
-	padding: clamp(5rem, 8vw, 8.5rem) 0;
+	padding: clamp(3.75rem, 5.5vw, 6rem) 0;
 }
 
 .section-inner {
@@ -911,7 +911,7 @@ body.genospect-site {
 .form-submit { width: 100%; border: 0; }
 .form-note { margin-top: 0.8rem; color: #4d6975; font: 0.51rem/1.5 var(--mono); text-align: center; }
 
-#footer { margin-left: 18rem; padding: 1.7rem clamp(1.5rem, 5vw, 4rem); border-top: 1px solid var(--line-dark); background: #02080c; color: #526b76; }
+#footer { margin-left: 15rem; padding: 1.7rem clamp(1.5rem, 5vw, 4rem); border-top: 1px solid var(--line-dark); background: #02080c; color: #526b76; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; max-width: 1380px; margin: 0 auto; }
 .footer-brand { color: #67d7dd; font: 800 0.72rem/1 var(--mono); letter-spacing: 0.12em; }
 .footer-inner p { font: 0.55rem/1.4 var(--mono); }
